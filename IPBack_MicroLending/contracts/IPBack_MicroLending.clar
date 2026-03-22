@@ -213,7 +213,6 @@
       { loan-ids: (unwrap-panic (as-max-len? (append (get loan-ids cur) loan-id) u20)) })
   )
 )
-
 ;; Initialise or update credit score entry
 (define-private (update-credit
     (borrower principal)
