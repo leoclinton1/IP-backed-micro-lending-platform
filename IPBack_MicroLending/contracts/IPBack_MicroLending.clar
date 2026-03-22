@@ -601,7 +601,6 @@
     (ok true)
   )
 )
-
 ;; Arbitrator can seize IP on behalf of lender without waiting for grace period
 (define-public (arbitrate-liquidate (loan-id uint))
   (let
