@@ -312,6 +312,7 @@
 ;; ----------------------------------------------------------------
 ;; PUBLIC - LOAN REQUEST
 ;; ----------------------------------------------------------------
+
 ;; Borrower requests a loan, locking their IP as collateral.
 ;; - principal-ustx : amount they want to borrow
 ;; - interest-bps   : annual interest rate they offer to pay (e.g. 1000 = 10%)
