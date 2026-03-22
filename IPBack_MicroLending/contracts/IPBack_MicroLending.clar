@@ -236,7 +236,6 @@
     )
   )
 )
-
 ;; Validate IP type
 (define-private (valid-ip-type (t uint))
   (or (is-eq t IP-COPYRIGHT) (is-eq t IP-PATENT)
@@ -313,7 +312,6 @@
 ;; ----------------------------------------------------------------
 ;; PUBLIC - LOAN REQUEST
 ;; ----------------------------------------------------------------
-
 ;; Borrower requests a loan, locking their IP as collateral.
 ;; - principal-ustx : amount they want to borrow
 ;; - interest-bps   : annual interest rate they offer to pay (e.g. 1000 = 10%)
