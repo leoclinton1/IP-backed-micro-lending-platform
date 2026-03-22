@@ -415,7 +415,6 @@
 ;; ----------------------------------------------------------------
 ;; PUBLIC - FUNDING
 ;; ----------------------------------------------------------------
-
 ;; Lender funds a pending loan request.
 ;; Sends exact principal-ustx in STX to the borrower.
 (define-public (fund-loan (loan-id uint))
