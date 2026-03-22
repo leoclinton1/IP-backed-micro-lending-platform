@@ -198,7 +198,6 @@
 (define-private (bps-of (amount uint) (bps uint))
   (/ (* amount bps) u10000)
 )
-
 ;; Append loan-id to borrower list
 (define-private (track-borrower-loan (borrower principal) (loan-id uint))
   (let ((cur (default-to { loan-ids: (list) } (map-get? borrower-loans { borrower: borrower }))))
